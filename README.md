@@ -1,4 +1,7 @@
 # MediScribe - Intelligent Medical Transcription & SOAP Documentation System
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=Dummy-PPL-Kel-5_backend&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Dummy-PPL-Kel-5_backend)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=Dummy-PPL-Kel-5_backend&metric=coverage)](https://sonarcloud.io/summary/new_code?id=Dummy-PPL-Kel-5_backend)
+
 MediScribe adalah solusi inovatif berbasis AI untuk mengotomatisasi proses transkripsi percakapan medis antara dokter dan pasien menjadi dokumentasi klinis terstruktur dalam format SOAP (Subjective, Objective, Assessment, Plan). Aplikasi ini dirancang khusus untuk meningkatkan efisiensi dokumentasi medis, mengurangi beban administratif tenaga kesehatan, dan meningkatkan kualitas rekam medis.
 
 ## Latar Belakang dan Tujuan
@@ -15,8 +18,12 @@ Teknologi Natural Language Processing (NLP) dan Large Language Model menganalisi
 2. **Objective**: Hasil pemeriksaan fisik, vital signs, lab results yang disebutkan
 3. **Assessment**: Diagnosis, differential diagnosis, clinical reasoning
 4. **Plan**: Treatment plan, resep obat, follow-up instructions, referrals
-5. **Medical Terminology Recognition**: Database komprehensif terminologi medis Indonesia (ICD-10, ICD-11) memastikan istilah medis ditranskripsikan dengan benar dan konsisten. Sistem juga mendukung singkatan medis umum dan dapat expand abbreviations secara kontekstual.
-6. **Multi-language Support**: Mendukung percakapan dalam Bahasa Indonesia, Inggris, dan code-switching yang umum terjadi dalam praktik medis di Indonesia.
+
+### Medical Terminology Recognition
+Database komprehensif terminologi medis Indonesia (ICD-10, ICD-11) memastikan istilah medis ditranskripsikan dengan benar dan konsisten. Sistem juga mendukung singkatan medis umum dan dapat expand abbreviations secara kontekstual.
+
+### Multi-language Support
+Mendukung percakapan dalam Bahasa Indonesia, Inggris, dan code-switching yang umum terjadi dalam praktik medis di Indonesia.
 
 ### Integration dengan EMR/HIS
 MediScribe dapat terintegrasi dengan Electronic Medical Record atau Hospital Information System existing melalui REST API atau HL7 FHIR standard, memungkinkan seamless data flow tanpa manual input.
