@@ -1,10 +1,10 @@
-name: Build
+name: Test
 on:
   push:
-    branches:
-      - main
+    branches: ["dev", "staging", "main"]
   pull_request:
-    types: [opened, synchronize, reopened]
+    branches: ["dev", "staging", "main"]
+  workflow_dispatch:
 jobs:
   sonarqube:
     name: SonarQube
